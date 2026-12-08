@@ -21,8 +21,8 @@ Este repositorio cuenta con una serie educativa y técnica multiformato generada
 |---|:---:|---|---|:---:|:---:|---|
 | 1 | 📽️ Guía Vídeo | [**Datadog on OpenShift (Parte 1)**](https://www.youtube.com/watch?v=uE4qFDB4oe4) | Arquitectura y Fundamentos | 🇺🇸 Inglés *(CC 20+)* | `8:00` | [▶️ Ver Vídeo](https://www.youtube.com/watch?v=uE4qFDB4oe4) |
 | 2 | 📽️ Guía Vídeo | [**Datadog on OpenShift 2 (Parte 2)**](https://www.youtube.com/watch?v=psCcEi61Zmg) | APM e Instrumentación | 🇺🇸 Inglés *(CC 20+)* | `8:39` | [▶️ Ver Vídeo](https://www.youtube.com/watch?v=psCcEi61Zmg) |
-| 3 | 🎙️ **Podcast** | [**Podcast: Evita la bancarrota en Datadog por logs en OpenShift**](https://www.youtube.com/watch?v=EXC-9h8_iP0) | FinOps y Control de Costes | 🇪🇸 Español *(CC)* | `21:05` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=EXC-9h8_iP0) |
-| 4 | 🎙️ **Podcast** | [**Podcast: Scaling Datadog on OpenShift with Operators**](https://www.youtube.com/watch?v=gRCZkp8u8eY) | Platform Engineering y Escalado | 🇺🇸 Inglés *(CC 20+)* | `47:43` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=gRCZkp8u8eY) |
+| 3 | 🎙️ **Podcast** | [**Podcast: Evita la bancarrota en Datadog por logs en OpenShift**](https://www.youtube.com/watch?v=cqKceEU8Wv0) | FinOps y Control de Costes | 🇪🇸 Español *(CC)* | `21:05` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=cqKceEU8Wv0) |
+| 4 | 🎙️ **Podcast** | [**Podcast: Scaling Datadog on OpenShift with Operators**](https://www.youtube.com/watch?v=yhqfo5t4ZKw) | Platform Engineering y Escalado | 🇺🇸 Inglés *(CC 20+)* | `47:43` | [▶️ Escuchar Podcast](https://www.youtube.com/watch?v=yhqfo5t4ZKw) |
 | 5 | 📽️ Guía Vídeo | [**Datadog on OpenShift 3 (Part 3)**](https://www.youtube.com/watch?v=67Fg9wcdwGo) | Métricas, Logs y Day-2 Ops | 🇺🇸 Inglés *(CC 20+)* | `9:10` | [▶️ Ver Vídeo](https://www.youtube.com/watch?v=67Fg9wcdwGo) |
 | 6 | 📽️ Guía Vídeo | [**Datadog en GitOps: Visibilidad CI y Canary Rollouts**](https://www.youtube.com/watch?v=VQKNKBGRxQM) | GitOps y Progressive Delivery | 🇺🇸 Inglés *(CC)* | `7:55` | [▶️ Ver Vídeo](https://www.youtube.com/watch?v=VQKNKBGRxQM) |
 
